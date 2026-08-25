@@ -58,10 +58,22 @@ The answer changes how much to gather.
 **Full app** — collect branding first, but only what's missing. If the user already stated something, don't ask again. Ask everything at once, in a single message, not one question at a time:
 
 - **App name** — appears in nav bars, auth, paywall, and the icon
-- **Accent color** — one hex. Used for the FAB, active tab, links, and toggle on-states. If they have no preference, propose one and move on
+- **Accent color** — one hex. Used for the FAB, active tab, links, and toggle on-states. If they have no preference, choose one yourself using the rules below, state it, and move on — don't make them decide
 - **App icon** — ask whether they have one. If not, describe what would suit the app in one line and note that they can generate it separately and drop the file in; don't block on it
 - **Tone of voice** — plain, warm, or technical. Affects every string in the app
 - **Platforms** — iOS only, or Android too. Changes whether platform-specific components need fallbacks
+
+**Choosing an accent when the user hasn't specified one.** Two hard requirements, then one judgement call.
+
+*It must be legible on both pure black and pure white*, since the app supports both appearances — at least 3:1 contrast against each. This eliminates more than it sounds: yellows and pale tints disappear on white, navy and deep tones disappear on black. Mid-saturation colors survive both.
+
+*It must be the only color on screen and still look intentional.* On a black-and-white interface the accent has nowhere to hide, so it should be confident and saturated. Muted, dusty, or pastel accents read as timid and are a large part of the cheap look.
+
+*Then take a cue from the app — but not the obvious one.* Food does not have to be orange, finance does not have to be blue, health does not have to be green, fitness does not have to be red. That mapping is what every generic app reaches for and it's precisely the look this skill exists to kill. Go one step sideways: a cooking app in a deep ember red rather than orange, a finance app in a sharp green rather than corporate blue, a journalling app in ink indigo. The accent should feel chosen rather than defaulted.
+
+Safe starting points that clear both contrast checks: `#0A84FF` blue, `#5E5CE6` indigo, `#BF5AF2` violet, `#FF375F` pink, `#FF9F0A` amber, `#32D74B` green. Adjust from there rather than treating them as a menu.
+
+State the choice in one line with the reason — "going with a deep ember `#E0453D`, since it suits cooking without landing on the usual orange" — so the user can override it in three words if they disagree.
 
 Do not ask about layout, spacing, typography, dark mode, or component style. Those are settled by this skill and asking implies they're open.
 
