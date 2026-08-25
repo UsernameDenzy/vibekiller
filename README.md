@@ -46,7 +46,7 @@ Claude Code loads `SKILL.md` plus only the references relevant to what it's buil
 Clone into your personal skills directory:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/vibekiller.git ~/.claude/skills/vibekiller
+git clone https://github.com/UsernameDenzy/vibekiller.git ~/.claude/skills/vibekiller
 ```
 
 Or, for a single project, into `.claude/skills/` at the project root so it's versioned with the code and shared with anyone who clones the repo.
