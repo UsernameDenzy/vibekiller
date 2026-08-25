@@ -76,3 +76,7 @@ React Native projects want `expo-router` native tabs, `expo-glass-effect`, `reac
 ## License
 
 MIT
+
+## Support
+
+If you liked VibeKiller, I'd appreciate any support — you can [buy me a coffee](https://buymeacoffee.com/denzytrynamakeit).
